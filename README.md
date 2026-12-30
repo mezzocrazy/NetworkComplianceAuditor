@@ -9,6 +9,7 @@ This is a network automation tool meant to replace manual network device configu
 
 # Architecture
 
+'''
 |-- main.py                       # Minimal CLI entrypoint and command dispatch
 |-- configs/                      # Holds the device inventory and compliance standards YAML files
 |-- modules/                      # Holds the modules that hold the command files to be imported into main.py
@@ -16,6 +17,7 @@ This is a network automation tool meant to replace manual network device configu
 |   |-- {Other module files}      # Other python files that create command objects when imported by main.py, allowing them to be run in the CLI
 |   |-- resources/                # Holds companion files (Jinja2 script templates, YAML, etc.) for modules in the parent directory
 |-- .github/workflows/            # CI pipeline
+'''
 
 # Roadmap
 Development
