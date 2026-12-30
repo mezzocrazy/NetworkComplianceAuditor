@@ -21,11 +21,11 @@ This is a network automation tool meant to replace manual network device configu
 
 # Roadmap
 Development
--[] Phase 1: Initial README, CI pipeline, and repository structure
--[] Phase 2: YAML source-of-truth schema, command.py file/command dataclass structure, main.py
--[] Phase 3: Compliance standards YAML schema, Jinja2 template show configuration templates, audit module
+- [ ] Phase 1: Initial README, CI pipeline, and repository structure
+- [ ] Phase 2: YAML source-of-truth schema, command.py file/command dataclass structure, main.py
+- [ ] Phase 3: Compliance standards YAML schema, Jinja2 template show configuration templates, audit module
 
 Post-release feature additions
--[] Remediation module and Jinja2 templates
--[] NetBox API addition and auto detection of source-of-truth technology
--[] Non-manual detection and execution mode
+- [ ] Remediation module and Jinja2 templates
+- [ ] NetBox API addition and auto detection of source-of-truth technology
+- [ ] Non-manual detection and execution mode
