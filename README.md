@@ -1,6 +1,6 @@
 # Network Configuration Compliance Auditor
 
-This is a modular Python command-line program for auditing Cisco IOS device configurations against a YAML or NetBox source-of-truth using Netmiko and Jinja2. 
+This is a modular Python command-line program for auditing Cisco IOS device configurations using a YAML or NetBox source-of-truth using Netmiko and Jinja2. 
 > Progress: Phase 1 development
 
 # Overview
